@@ -1,17 +1,7 @@
-<div align="center">
-
-# 🎭 ConsentTheater
-
-**A non-commercial, open-source project for GDPR & tracker transparency.**
-
-[Website](https://consenttheater.org) ·
+**[Website](https://consenttheater.org)** ·
 [Handbook](https://consenttheater.org/handbook/) ·
 [Methodology](https://consenttheater.org/methodology/) ·
 [Extension](https://consenttheater.org/extension/)
-
-</div>
-
----
 
 > [!IMPORTANT]
 > **Active development lives on [Codeberg](https://codeberg.org/ConsentTheater).**
@@ -44,14 +34,15 @@ sponsorships, no profiling, no paywall.
 ## The data
 
 The tracker catalogue — the *Playbill* — is an open package on npm as
-[`@consenttheater/playbill`](https://www.npmjs.com/package/@consenttheater/playbill).
+`@consenttheater/playbill`. Its source lives on
+[Codeberg](https://codeberg.org/ConsentTheater/playbill).
 It's public so its claims are auditable: inspect it, reuse it, or propose corrections.
 
 ## Contact
 
 Found something incorrect, or want to get involved?
-📧 developer@consenttheater.org
+📧 hello@consenttheater.org
 
-<div align="center">
-<sub>© 2026 ConsentTheater · Non-commercial, open-source project (AGPL-3.0)</sub>
-</div>
+---
+
+<sub>© 2026 ConsentTheater · Non-commercial, open-source project (AGPL-3.0) · Primary home: Codeberg, GitHub repositories are read-only mirrors.</sub>
