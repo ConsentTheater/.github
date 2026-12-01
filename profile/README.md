@@ -1,7 +1,4 @@
-**[Website](https://consenttheater.org)** ·
-[Handbook](https://consenttheater.org/handbook/) ·
-[Methodology](https://consenttheater.org/methodology/) ·
-[Extension](https://consenttheater.org/extension/)
+# ConsentTheater
 
 > [!IMPORTANT]
 > **Active development lives on [Codeberg](https://codeberg.org/ConsentTheater).**
@@ -12,37 +9,12 @@
 > [Codeberg](https://codeberg.org/ConsentTheater).
 > Anything filed on a GitHub mirror is closed automatically.
 
-## What this is
+ConsentTheater is an independent, non-commercial research project about web tracking. It documents the cookies and trackers websites use, including those that load before you make a choice on a cookie banner.
 
-Every time you open a website, your browser quietly talks to dozens of third
-parties — analytics platforms, ad networks, fingerprinting libraries, session
-recorders. ConsentTheater catalogues them: every cookie, every domain, every
-company behind them, with a plain-language description of what each one does
-and where it sits in the GDPR picture.
+The [browser extension](https://consenttheater.org/extension/) shows which cookies a site sets and which other domains your browser contacts. If a name looks unfamiliar, look it up on [consenttheater.org](https://consenttheater.org/) to see who runs the service and what it does.
 
-The goal is educational — a consistent, auditable reference for individuals,
-compliance professionals, journalists, and researchers. No ads, no
-sponsorships, no profiling, no paywall.
+The catalogue behind the lookup is called [Playbill](https://codeberg.org/ConsentTheater/playbill). If an entry is wrong or missing, [open an issue on Codeberg](https://codeberg.org/ConsentTheater/playbill/issues) with what you found.
 
-## What we are
+[Privacy handbook](https://consenttheater.org/handbook/) · [How we classify trackers](https://consenttheater.org/methodology/) · [Contact](mailto:developer@consenttheater.org)
 
-- **Non-commercial.** Not a product, not a service, not a brand extension.
-- **Open source** under [AGPL-3.0](https://consenttheater.org/license/).
-- **Community-run** and volunteer-maintained.
-- **Neutral.** Not affiliated with any regulator, advocacy group, law firm, or vendor.
-
-## The data
-
-The tracker catalogue — the *Playbill* — is an open package on npm as
-`@consenttheater/playbill`. Its source lives on
-[Codeberg](https://codeberg.org/ConsentTheater/playbill).
-It's public so its claims are auditable: inspect it, reuse it, or propose corrections.
-
-## Contact
-
-Found something incorrect, or want to get involved?
-📧 hello@consenttheater.org
-
----
-
-<sub>© 2026 ConsentTheater · Non-commercial, open-source project (AGPL-3.0) · Primary home: Codeberg, GitHub repositories are read-only mirrors.</sub>
+© 2026 [Alex Zappa](https://alex.zappa.dev/) (creator and maintainer) and ConsentTheater contributors. The code and catalogue are open source under [AGPL-3.0-or-later](https://consenttheater.org/license/).
